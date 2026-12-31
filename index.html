@@ -908,6 +908,37 @@ body:has(#app:not([hidden]) #dashboard.v7-current):not(.v26direction)>footer{dis
 @media(max-width:920px){#fleetCounts{grid-template-columns:repeat(3,minmax(0,1fr))}#fleetPanels{grid-template-columns:1fr}#fleetList{max-height:330px}}
 @media(max-width:560px){#fleetPriority{display:block;padding:10px 13px}#fleetCounts{grid-template-columns:repeat(2,minmax(0,1fr))}#fleetActivity{flex-wrap:wrap}.fleetHead{gap:4px}#fleetLegend{min-width:130px}.fleetItem small{font-size:12px}}
 }
+</style><style>
+#app .profile-bar #plusBell{position:relative;background:#edf5f7!important;border:0!important;color:#0e4c62!important;padding:9px!important;min-width:39px;width:40px!important;flex:none}
+#plusBell svg{display:block;width:21px;height:21px}
+#plusCount{position:absolute;right:-6px;top:-6px;min-width:19px;height:19px;line-height:19px;font-size:11px;border-radius:15px;background:#c62f3b;color:white}
+#app #nav #monthlyLink{display:block;margin:2px 0;padding:9px 5px 9px 42px;font:500 13px/1.4 "Segoe UI",Arial;color:#e0eaf4;text-decoration:none;border-radius:9px}
+#app #nav #monthlyLink:hover{background:#224762}
+#app #nav #monthlyLink[hidden],#plusCount[hidden]{display:none!important}
+#fleetCounts .fleetMetric{cursor:pointer;text-align:left;transition:box-shadow .18s,transform .18s}
+#fleetCounts .fleetMetric:hover,#fleetCounts .fleetMetric:focus-visible{box-shadow:0 3px 10px #17385220;outline:2px solid var(--accent);transform:translateY(-2px)}
+#plusDialog{color:#17344c;width:min(930px,95vw);max-width:95vw;max-height:88dvh;overflow:auto;border:0;border-radius:16px;padding:0;box-shadow:0 16px 70px #0e284333}
+#plusDialog::backdrop{background:#09253f87}
+#plusDialog .plusHeader,#plusDialog .plusItem,#plusDialog .plusFilters{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+#plusDialog .plusHeader{background:#102d47;position:sticky;top:0;z-index:2;padding:15px 22px}
+#plusDialog h2{font-size:20px;color:white;margin:0}
+#plusBody{padding:20px 22px}
+#plusBody .plusItem{padding:15px 0;border-bottom:1px solid #e2ebee;overflow-wrap:anywhere}
+#plusBody .plusItem>div{flex:1;min-width:155px}
+#plusBody .plusItem small{display:block;margin-top:5px;color:#526982;font-size:14px}
+#plusBody .urgent b{color:#b22a38}
+#plusBody .plusFilters{justify-content:flex-start;margin:0 0 15px}
+#plusBody .plusFilters>*{width:auto;max-width:100%;margin:0}
+#plusDialog button{font-size:14px!important;background:#e5f4f2!important;color:#006864!important;padding:10px 14px!important;border:0!important;margin:0!important;width:auto!important;box-shadow:none!important}
+#plusDialog button:hover{background:#d0e8e4!important}
+#plusBody .plusWarn{color:#8c4a0b;font-size:14px}
+#plusBody table{min-width:675px;width:100%;border-collapse:collapse}
+#plusBody .tablewrap{overflow:auto;max-height:45vh}
+#plusBody th,#plusBody td{padding:10px 8px!important;font-size:13px!important}
+#plusBody th{background:#135b69!important;color:#fff!important}
+#plusBody .plusTotal td{font-weight:bold;background:#e7f6f3!important}
+@media(max-width:600px){#plusBody,#plusDialog .plusHeader{padding:14px}#app>.profile-bar .identity{flex-basis:52%!important}#app>.profile-bar .avatar{display:none!important}#app>.profile-bar #who{font-size:13px!important}#plusDialog h2{font-size:17px}}
+@media print{#plusDialog,#plusBell{display:none!important}}
 </style></head><body>
 <header class="adkoul-topbar"><div class="adkoul-brand"><img class="adkoul-logo" src="data:image/webp;base64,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" alt="Logo officiel ONG ADKOUL"><div class="adkoul-brand-copy"><strong>ONG ADKOUL</strong><span>Contrôle et maintenance des véhicules</span></div></div><span class="adkoul-product">Gestion du parc automobile</span></header>
 <main>
@@ -929,7 +960,7 @@ body:has(#app:not([hidden]) #dashboard.v7-current):not(.v26direction)>footer{dis
 <p id="loginMsg" role="status" aria-live="polite"></p>
 <button type="button" id="backLogin" class="textBtn" hidden>← Retour à la connexion</button></section>
 <div id="app" hidden>
-<div class="card toolbar profile-bar"><div class="identity"><div class="avatar" aria-hidden="true">AA</div><div class="profile-info"><div class="identity-line"><strong id="who"></strong></div><div id="role" class="muted"></div></div></div><div class="profile-actions"><button id="changePassword" type="button" class="password-link">Mot de passe</button><button id="reload" class="secondary">↻ Actualiser</button><button id="logout" class="secondary">Déconnexion</button></div></div>
+<div class="card toolbar profile-bar"><div class="identity"><div class="avatar" aria-hidden="true">AA</div><div class="profile-info"><div class="identity-line"><strong id="who"></strong></div><div id="role" class="muted"></div></div></div><button type="button" id="plusBell" aria-label="Notifications" disabled title="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17h16l-2-4V9a6 6 0 0 0-12 0v4ZM10 20q2 3 4 0M12 3V1"/></svg><span id="plusCount" hidden></span></button><div class="profile-actions"><button id="changePassword" type="button" class="password-link">Mot de passe</button><button id="reload" class="secondary">↻ Actualiser</button><button id="logout" class="secondary">Déconnexion</button></div></div>
 <div id="passwordPanel" class="card password-panel" hidden><div class="toolbar"><div><h2>Modifier mon mot de passe</h2><p class="muted">Cette modification concerne uniquement votre compte connecté.</p></div><button type="button" class="secondary" id="closePassword">Fermer</button></div><form id="passwordForm"><div class="grid"><div><label for="currentPassword">Mot de passe actuel *</label><input id="currentPassword" type="password" autocomplete="current-password" required></div><div><label for="newPassword">Nouveau mot de passe *</label><input id="newPassword" type="password" minlength="12" autocomplete="new-password" required></div><div><label for="confirmPassword">Confirmer le nouveau mot de passe *</label><input id="confirmPassword" type="password" minlength="12" autocomplete="new-password" required></div></div><p class="muted">Au moins 12 caractères. Ne partagez jamais votre mot de passe.</p><button id="savePassword" type="submit">Enregistrer mon nouveau mot de passe</button><p id="passwordMessage" role="status"></p></form></div>
 <details class="system-info"><summary>Informations techniques</summary><div class="banner"><strong>Enregistrement Supabase :</strong> toutes les opérations utilisent les tables du nouveau projet. Si une colonne attendue diffère de votre schéma ou si une politique RLS refuse l'opération, un message d'erreur s'affichera. Aucune donnée n'est enregistrée seulement dans le navigateur.</div></details>
 <nav id="nav">
@@ -979,7 +1010,8 @@ body:has(#app:not([hidden]) #dashboard.v7-current):not(.v26direction)>footer{dis
 <section id="users" class="panel" hidden><div class="card"><h2>Utilisateurs et permissions</h2><form id="v25Create"><h3>Ajouter un utilisateur</h3><div class="grid"><div><label>Nom complet</label><input name="name" required maxlength="200"></div><div><label>Fonction</label><input name="role" required maxlength="200"></div><div><label>Email</label><input name="email" type="email" required></div><div><label>Mot de passe initial (12 caractères minimum)</label><input name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password" required></div></div><button>Ajouter l'utilisateur</button></form><p class="muted">Les comptes supprimés de la liste active sont désactivés ; leurs historiques sont conservés.</p><form id="v25Edit" hidden><h3 id="v25EditTitle"></h3><input type="hidden" name="id"><div id="v25Identity"><label>Nom complet</label><input name="name" maxlength="200"><label>Fonction</label><input name="role" maxlength="200"></div><div id="v25Password"><label>Nouveau mot de passe (12 caractères minimum)</label><input name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password"></div><button>Enregistrer</button><button type="button" class="secondary" id="v25Cancel">Annuler</button></form><div id="userList"></div><div id="v5Permissions" aria-live="polite"></div>
 <h3 hidden>Attribuer une permission à un utilisateur existant</h3><form id="permissionForm" hidden><div class="grid"><div><label>Profil *</label><select id="permissionUser" name="utilisateur_id" required></select></div><div><label>Permission *</label><select id="permissionName" name="permission" required></select></div><div><label>Décision</label><select name="autorise"><option value="true">Autoriser</option><option value="false">Refuser</option></select></div></div><button type="submit">Enregistrer la permission</button></form>
 <p class="muted">Cette opération dépend des politiques RLS de la table <code>autorisations</code>. Les profils non administrateurs ne doivent pas pouvoir s'accorder eux-mêmes des droits.</p></div></section>
-</div><section id="recordDetail" hidden aria-label="Fiche détaillée imprimable"><div class="detail-header"><h2 id="detailTitle">Fiche de contrôle</h2><div class="no-print"><button type="button" id="printDetail">Imprimer / PDF</button><button type="button" id="closeDetail" class="secondary">Fermer</button></div></div><p class="print-only">ADKOUL — Contrôle et maintenance des véhicules</p><div id="detailBody"></div><p class="muted">Document généré depuis les informations enregistrées dans Supabase. Les champs non renseignés sont indiqués comme tels.</p></section></main><footer>ADKOUL • Contrôle et maintenance • Interface V24</footer>
+</div><section id="recordDetail" hidden aria-label="Fiche détaillée imprimable"><div class="detail-header"><h2 id="detailTitle">Fiche de contrôle</h2><div class="no-print"><button type="button" id="printDetail">Imprimer / PDF</button><button type="button" id="closeDetail" class="secondary">Fermer</button></div></div><p class="print-only">ADKOUL — Contrôle et maintenance des véhicules</p><div id="detailBody"></div><p class="muted">Document généré depuis les informations enregistrées dans Supabase. Les champs non renseignés sont indiqués comme tels.</p></section></main><footer>ADKOUL • Contrôle et maintenance • Interface V25</footer>
+<dialog id="plusDialog" aria-labelledby="plusTitle"><div class="plusHeader"><h2 id="plusTitle"></h2><button type="button" id="plusClose">Fermer</button></div><div id="plusBody"></div></dialog>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 'use strict';
@@ -1010,10 +1042,10 @@ function updateQuestionProgress(){const all=[...document.querySelectorAll('[data
 $('inspectionForm').addEventListener('reset',()=>setTimeout(()=>{document.querySelectorAll('.q').forEach(q=>{delete q.dataset.status;const d=q.querySelector('textarea');if(d){d.hidden=true;d.required=false}});updateQuestionProgress()},0));
 function formJSON(form,keys){const out={};for(const k of keys){const v=val(form,k);out[k]=v||null}return out}
 async function readTable(table){const {data,error}=await sb.from(table).select('*').limit(500);if(error)throw error;return data||[]}
-async function load(){if(!session)return;fleetLoading=true;$('fleetCounts').replaceChildren();$('fleetList').replaceChildren();$('fleetLegend').replaceChildren();$('fleetRing').style.background='';$('fleetTotal').textContent='—';$('fleetMessage').textContent='Vérification des départs en cours…';$('fleetPriority').dataset.tone='amber';msg('Chargement des données…');try{
+async function load(){if(!session)return;plusReset();fleetLoading=true;$('fleetCounts').replaceChildren();$('fleetList').replaceChildren();$('fleetLegend').replaceChildren();$('fleetRing').style.background='';$('fleetTotal').textContent='—';$('fleetMessage').textContent='Vérification des départs en cours…';$('fleetPriority').dataset.tone='amber';msg('Chargement des données…');try{
 const results=await Promise.allSettled(['vehicules','controles','reparations','vidanges'].map(readTable));const [v,c,r,o]=results.map(x=>x.status==='fulfilled'?x.value:[]);const erreurs=results.map((x,i)=>x.status==='rejected'?['vehicules','controles','reparations','vidanges'][i]:null).filter(Boolean);
 vehicles=v;histories={controles:c,reparations:r,vidanges:o};
-fleetErrors=erreurs;renderVehicles();renderHistory();renderV20();renderOilV20();await loadV21();await loadV22();fleetLoading=false;fleetSummary();refreshMissionLink();await loadUsers();await v32Load();await v322Load();await v27Load();await v30Load();v26Render();msg(erreurs.length?'Acces limite : lecture refusee pour '+erreurs.join(', ')+'.':'Donnees chargees depuis Supabase.',erreurs.length>0);
+fleetErrors=erreurs;renderVehicles();renderHistory();renderV20();renderOilV20();await loadV21();await loadV22();fleetLoading=false;fleetSummary();refreshMissionLink();await loadUsers();await v32Load();await v322Load();await v27Load();await v30Load();plusReady=true;plusUpdate();v26Render();msg(erreurs.length?'Acces limite : lecture refusee pour '+erreurs.join(', ')+'.':'Donnees chargees depuis Supabase.',erreurs.length>0);
 }catch(e){displayError(e,'Lecture Supabase impossible');}}
 function vehicleName(v){return v.immatriculation||v.numero_immatriculation||v.id}
 function vehicleKm(v){return Number(v.kilometrage_actuel??v.kilometrage??0)}
@@ -1080,6 +1112,7 @@ function fleetSummary(){
   el.append(icon,fleetElement('strong',n??'—'),fleetElement('span',label));
   if(i===5)el.title='Échéances proches, dépassées ou références manquantes';
   if(i===2)el.title='Les véhicules bloqués sont comptés dans Bloqués uniquement';
+  el.setAttribute('role','button');el.tabIndex=0;el.setAttribute('aria-haspopup','dialog');el.onclick=()=>plusDetails(i);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}};
   return el
  }));
  const list=$('fleetList');list.replaceChildren();
@@ -1624,14 +1657,14 @@ function v28Render(root){
 }
 let v30Rows=[];
 async function v30Load(){
- const root=$('v30Body');root.replaceChildren();v30Rows=[];
+ const root=$('v30Body');root.replaceChildren();v30Rows=[];docsLoaded=false;
  if(!hasPermission('consulter_controles')&&!hasPermission('gerer_vehicules'))return;
  const e=(tag,t,p=root)=>{const n=document.createElement(tag);n.textContent=t;p.append(n);return n};
- const {data,error}=await sb.from('dossiers_vehicules').select('*');if(error){e('p','Dossiers indisponibles : '+error.message);return;}v30Rows=data||[];
- const fields=[['chassis','Numéro de châssis','text'],['date_acquisition','Date acquisition','date'],['carte_grise','Référence carte grise','text'],['assureur','Assureur','text'],['police_assurance','Police assurance','text'],['expiration_assurance','Expiration assurance','date'],['expiration_visite','Expiration visite technique','date'],['affectation','Projet / base','text']];
+ const {data,error}=await sb.from('dossiers_vehicules').select('*');if(error){e('p','Dossiers indisponibles : '+error.message);return;}v30Rows=data||[];docsLoaded=true;plusUpdate();
+ const fields=[['chassis','Numéro de châssis','text'],['date_acquisition','Date acquisition','date'],['carte_grise','Référence carte grise','text'],['assureur','Assureur','text'],['police_assurance','Police assurance','text'],['expiration_assurance','Expiration assurance','date'],['expiration_visite','Expiration visite technique','date'],['expiration_vignette','Expiration vignette','date'],['affectation','Projet / base','text']];
  const sel=e('select','');for(const v of vehicles){const o=e('option',vehicleName(v),sel);o.value=v.id;}
- const body=e('div','');const draw=()=>{body.replaceChildren();if(!sel.value)return;const row=v30Rows.find(r=>String(r.vehicule_id)===sel.value)||{};const f=e('form','',body);const grid=e('div','',f);grid.className='grid';const can=hasPermission('gerer_vehicules');for(const [key,label,type] of fields){const d=e('div','',grid);e('label',label,d);const input=e('input','',d);input.name=key;input.type=type;input.value=row[key]||'';input.disabled=!can;if(key.startsWith('expiration_')){const days=row[key]?Math.ceil((Date.parse(row[key]+'T00:00:00Z')-Date.parse(new Date().toISOString().slice(0,10)+'T00:00:00Z'))/86400000):null;e('small',days===null?'Échéance non renseignée':days<0?'Expirée':days<=30?'À renouveler : '+days+' j':'Valide selon date saisie',d);}}
- if(can){const b=e('button','Enregistrer le dossier',f);b.type='submit';f.onsubmit=async ev=>{ev.preventDefault();b.disabled=true;try{const fd=new FormData(f),payload={vehicule_id:Number(sel.value)};for(const [key] of fields)payload[key]=String(fd.get(key)||'').trim()||null;const {error}=await sb.from('dossiers_vehicules').upsert(payload,{onConflict:'vehicule_id'});if(error)throw error;await v30Load();msg('Dossier enregistré.')}catch(err){displayError(err,'Dossier non enregistré')}finally{b.disabled=false}}}};sel.onchange=()=>{draw();v301Docs(docs,sel.value)};draw();const docs=e('div','');await v301Docs(docs,sel.value);
+ const body=e('div','');const draw=()=>{body.replaceChildren();if(!sel.value)return;const row=v30Rows.find(r=>String(r.vehicule_id)===sel.value)||{};const f=e('form','',body);const grid=e('div','',f);grid.className='grid';const can=hasPermission('gerer_vehicules');for(const [key,label,type] of fields){const d=e('div','',grid);e('label',label,d);const input=e('input','',d);input.name=key;input.type=type;input.value=row[key]||'';input.disabled=!can;if(key.startsWith('expiration_')){const days=row[key]?Math.ceil((Date.parse(row[key]+'T00:00:00Z')-Date.parse(plusDay()+'T00:00:00Z'))/86400000):null;e('small',days===null?'Échéance non renseignée':days<0?'Expirée':days<=30?'À renouveler : '+days+' j':'Valide selon date saisie',d);}}
+ if(can){const b=e('button','Enregistrer le dossier',f);b.type='submit';f.onsubmit=async ev=>{ev.preventDefault();b.disabled=true;try{const fd=new FormData(f),payload={vehicule_id:Number(sel.value)};for(const [key] of fields)payload[key]=String(fd.get(key)||'').trim()||null;const {error}=await sb.from('dossiers_vehicules').upsert(payload,{onConflict:'vehicule_id'});if(error)throw error;await v30Load();const chosen=$('v30Body').querySelector('select');if(chosen){chosen.value=String(payload.vehicule_id);chosen.dispatchEvent(new Event('change'))}msg('Dossier enregistré.')}catch(err){displayError(err,'Dossier non enregistré')}finally{b.disabled=false}}}};sel.onchange=()=>{draw();v301Docs(docs,sel.value)};draw();const docs=e('div','');await v301Docs(docs,sel.value);
 }
 async function v301Docs(root,vehicleId){
  root.replaceChildren();if(!/^\d+$/.test(vehicleId))return;
@@ -1677,11 +1710,245 @@ function v26Render(){
  if(tab==='Tableau de bord'||tab==='Parc automobile')table(['Véhicule','Kilométrage','Situation','Sécurité'],vehicles.map(v=>[vehicleName(v),vehicleKm(v).toLocaleString('fr-FR')+' km',openDepartures(v.id).length?'En mission':'Hors mission',!v22Ready?'Non vérifiée':blocked(v)?'Départ bloqué':'Aucun blocage enregistré']));
  if(tab==='Suivi financier'){const month=el('input','',content);month.type='month';const detail=el('div','',content);const refresh=()=>{detail.replaceChildren();const list=repairs.filter(r=>!month.value||String(r.date_reparation).startsWith(month.value));el('h3','Réparations : '+money(list.reduce((a,r)=>a+Number(r.cout||0),0)),detail);chart(detail,'Dépenses par véhicule',vehicles.map(v=>[vehicleName(v),list.filter(r=>String(r.vehicule_id)===String(v.id)).reduce((a,r)=>a+Math.max(0,Number(r.cout)||0),0),'#168c91']),money);if(v27OK){const fuel=v27Rows.filter(r=>!month.value||r.date_ravitaillement.startsWith(month.value));el('h3','Carburant acheté : '+money(fuel.reduce((a,r)=>a+Number(r.montant),0)),detail);chart(detail,'Carburant par véhicule',vehicles.map(v=>[vehicleName(v),fuel.filter(r=>String(r.vehicule_id)===String(v.id)).reduce((a,r)=>a+Number(r.montant),0),'#2877b5']),money);el('h3','Justificatifs carburant',detail);for(const r of fuel.filter(x=>x.chemin_facture)){const line=el('p',r.date_ravitaillement+' · '+labelVehicle(r.vehicule_id)+' · '+money(r.montant)+' ',detail);v271Invoice(line,r)}}else el('p','Carburant : données non accessibles.',detail);const oilList=oils.filter(r=>!month.value||String(r.date_vidange).startsWith(month.value));const known=oilList.filter(r=>{const c=oilExtra(r).cout;return c!==null&&c!==undefined&&c!==''&&Number.isFinite(Number(c))&&Number(c)>=0});const oilTotal=known.reduce((a,r)=>a+Number(oilExtra(r).cout),0);el('h3','Vidanges — coûts renseignés : '+money(oilTotal),detail);if(known.length!==oilList.length)el('p',(oilList.length-known.length)+' vidange(s) sans coût renseigné.',detail);const repairTotal=list.reduce((a,r)=>a+(Number(r.cout)||0),0);const fuelTotal=v27OK?v27Rows.filter(r=>!month.value||r.date_ravitaillement.startsWith(month.value)).reduce((a,r)=>a+Number(r.montant),0):0;el('h3','Total des dépenses accessibles et renseignées : '+money(repairTotal+oilTotal+fuelTotal),detail);el('p','Sous-total des réparations, vidanges et achats de carburant accessibles. Ne constitue pas un coût exhaustif du parc.',detail);chart(detail,'Répartition des dépenses renseignées',[['Réparations',repairTotal,'#2877b5'],['Vidanges',oilTotal,'#d49b42'],...(v27OK?[['Carburant',fuelTotal,'#168c91']]:[])],money)};month.onchange=refresh;refresh()}
  if(tab==='Alertes et sécurité'){if(!v22Ready)el('p','Registre de sécurité inaccessible.',content);else if(!open.length)el('p','Aucune anomalie ouverte accessible.',content);else table(['Véhicule','Anomalie','Criticité'],open.map(a=>[labelVehicle(a.vehicule_id),a.question,a.criticite]));el('h3','Entretien préventif',content);for(const v of vehicles){const d=oilDue(v);el('p',vehicleName(v)+' — prochaine vidange : '+(d?.target??'Non renseignée')+' km',content)}}
- if(tab==='Rapports'){table(['Véhicule','Réparation','Date','Coût'],repairs.map(r=>[labelVehicle(r.vehicule_id),r.description,r.date_reparation,money(r.cout||0)]));el('h3','Vidanges enregistrées',content);table(['Véhicule','Date','Kilométrage'],oils.map(r=>[labelVehicle(r.vehicule_id),r.date_vidange,r.kilometrage]));const b=el('button','Imprimer la synthèse',content);b.onclick=()=>window.print();const h=el('button','Consulter les historiques et factures',content);h.onclick=()=>{document.body.classList.add('v26history');activate('history')}}
+ if(tab==='Rapports'){content.append(plusButton('Rapport mensuel · PDF et Excel',()=>monthly()));table(['Véhicule','Réparation','Date','Coût'],repairs.map(r=>[labelVehicle(r.vehicule_id),r.description,r.date_reparation,money(r.cout||0)]));el('h3','Vidanges enregistrées',content);table(['Véhicule','Date','Kilométrage'],oils.map(r=>[labelVehicle(r.vehicule_id),r.date_vidange,r.kilometrage]));const b=el('button','Imprimer la synthèse',content);b.onclick=()=>window.print();const h=el('button','Consulter les historiques et factures',content);h.onclick=()=>{document.body.classList.add('v26history');activate('history')}}
  }
  for(const tab of ['Tableau de bord','Parc automobile','Suivi financier','Alertes et sécurité','Rapports']){const b=el('button',tab,nav);b.onclick=()=>{document.body.classList.remove('v26history');draw(tab)}}draw('Tableau de bord');
 }
-async function render(s){session=s;$('login').hidden=!!s;$('app').hidden=!s;if(!s)return;const {data,error}=await sb.from('profils').select('*').eq('id',s.user.id).maybeSingle();if(error||!data?.actif){$('app').hidden=true;$('login').hidden=false;$('loginMsg').textContent='Profil inactif ou inaccessible : '+(error?.message||'contactez l’administrateur');await sb.auth.signOut();return}profile=data;document.body.classList.toggle('v26direction',v26IsDirection());document.body.classList.remove('v26history');profile.permissions=[];if(!data.administrateur_principal){const {data:grants,error:grantsError}=await sb.from('autorisations').select('permission,autorise').eq('utilisateur_id',s.user.id);if(grantsError)displayError(grantsError,'Lecture des permissions');else profile.permissions=(grants||[]).filter(x=>x.autorise).map(x=>x.permission)}$('who').textContent=s.user.email;$('role').textContent=data.administrateur_principal?'Administrateur principal':'Utilisateur autorisé';$('users').querySelector('form').hidden=!data.administrateur_principal;applyV5Access();await load()}
+// Exports générés localement. Les textes du registre restent des cellules texte.
+function fleetZip(entries){
+ const enc=new TextEncoder(),files=[],directory=[];
+ let offset=0;
+ const le=(n,k=4)=>Array.from({length:k},(_,i)=>(n>>>(8*i))&255);
+ for(const [name,txt] of Object.entries(entries)){
+  const key=enc.encode(name),bytes=enc.encode(txt);
+  let crc=-1;for(const b of bytes){crc^=b;for(let j=0;j<8;j++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}crc=~crc;
+  const meta=[20,0,0,0,0,0,0,0,33,0,...le(crc),...le(bytes.length),...le(bytes.length),...le(key.length,2),0,0];
+  const header=new Uint8Array([80,75,3,4,...meta,...key]);
+  directory.push(new Uint8Array([80,75,1,2,20,0,...meta,...Array(10).fill(0),...le(offset),...key]));
+  files.push(header,bytes);offset+=header.length+bytes.length
+ }
+ const n=le(directory.length,2);
+ return new Blob([...files,...directory,new Uint8Array([80,75,5,6,0,0,0,0,...n,...n,...le(directory.reduce((a,x)=>a+x.length,0)),...le(offset),0,0])],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})
+}
+function fleetExcel(data){
+ const xml=s=>String(s).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+ const base='http://schemas.openxmlformats.org/',sheet=base+'spreadsheetml/2006/main',rel=base+'officeDocument/2006/relationships',mime='application/vnd.openxmlformats-officedocument.spreadsheetml.';
+ const links=items=>'<Relationships xmlns="'+base+'package/2006/relationships">'+items.map(([type,file],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+type+'" Target="'+file+'"/>').join('')+'</Relationships>';
+ const files={
+ '[Content_Types].xml':'<Types xmlns="'+base+'package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'+[['workbook','sheet.main'],['styles','styles'],['worksheets/sheet1','worksheet'],['worksheets/sheet2','worksheet']].map(([key,type])=>'<Override PartName="/xl/'+key+'.xml" ContentType="'+mime+type+'+xml"/>').join('')+'</Types>',
+ '_rels/.rels':links([['officeDocument','xl/workbook.xml']]),
+ 'xl/workbook.xml':'<workbook xmlns="'+sheet+'" xmlns:r="'+rel+'"><sheets><sheet name="Synthèse" sheetId="1" r:id="rId1"/><sheet name="Dépenses" sheetId="2" r:id="rId2"/></sheets></workbook>',
+ 'xl/_rels/workbook.xml.rels':links([['worksheet','worksheets/sheet1.xml'],['worksheet','worksheets/sheet2.xml'],['styles','styles.xml']]),
+ 'xl/styles.xml':'<styleSheet xmlns="'+sheet+'"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><color rgb="FFFFFFFF"/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF10596A"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf xfId="0" numFmtId="0" fontId="0" fillId="0" borderId="0"/><xf xfId="0" numFmtId="0" fontId="1" fillId="2" borderId="0" applyFont="1" applyFill="1"/><xf xfId="0" numFmtId="3" fontId="0" fillId="0" borderId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'};
+ data.tables.forEach((t,i)=>{
+  const rows=[['ONG ADKOUL · '+data.title],[t.title],...data.notes.map(x=>[x]),t.header,...t.rows],head=3+data.notes.length,end=String.fromCharCode(64+t.header.length);
+  const merges=Array.from({length:head-1},(_,j)=>'<mergeCell ref="A'+(j+1)+':'+end+(j+1)+'"/>').join('');
+  files['xl/worksheets/sheet'+(i+1)+'.xml']='<worksheet xmlns="'+sheet+'"><sheetViews><sheetView workbookViewId="0"><pane ySplit="'+head+'" topLeftCell="A'+(head+1)+'" state="frozen"/></sheetView></sheetViews><cols><col min="1" max="'+t.header.length+'" width="'+(i?27:19)+'" customWidth="1"/></cols><sheetData>'+rows.map((r,j)=>'<row r="'+(j+1)+'" ht="21" customHeight="1">'+r.map((v,k)=>{
+   const number=typeof v==='number',style=j===0||j===head-1||r[0]==='TOTAL'?1:number&&Number.isInteger(v)?2:0;
+   return '<c r="'+String.fromCharCode(65+k)+(j+1)+'" s="'+style+'" '+(number?'t="n"><v>'+v+'</v>':'t="inlineStr"><is><t>'+xml(plusFmt(v))+'</t></is>')+'</c>'
+  }).join('')+'</row>').join('')+'</sheetData><mergeCells count="'+(head-1)+'">'+merges+'</mergeCells><pageSetup orientation="landscape" fitToWidth="1" fitToHeight="0"/></worksheet>'
+ });
+ return fleetZip(files)
+}
+function fleetPDF(data){
+ const objects=['','<< /Type /Catalog /Pages 2 0 R >>','','<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>','<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'],pages=[];
+ const str=s=>Array.from(String(s).replace(/[\u202f\xa0]/g,' ').replace(/[–—]/g,'-').replace(/[’]/g,"'")).map(ch=>{let n=ch.charCodeAt(0);return (n>=32&&n<=255?n:63).toString(16).padStart(2,'0')}).join('');
+ let ops='',y;
+ const txt=(s,x,h,size=10,bold=false,col='0.07 0.19 0.28')=>{ops+=col+' rg BT /F'+(bold?2:1)+' '+size+' Tf '+x+' '+h+' Td <'+str(s)+'> Tj ET\n'};
+ const rect=(x,y,w,h,c)=>{ops+=c+' rg '+x+' '+y+' '+w+' '+h+' re f\n'};
+ function begin(){
+  ops='';rect(0,527,842,68,'0.06 0.18 0.28');txt('ONG ADKOUL',32,554,16,true,'1 1 1');txt(data.title,255,554,16,true,'1 1 1');
+  txt('Gestion du parc automobile   /   FCFA',32,21,9);txt('Page '+(pages.length+1),754,21,9);y=501;
+  for(const n of data.notes){txt(n,32,y,10,false,'0.58 0.25 0.06');y-=16}
+ }
+ function finish(){
+  const p=objects.length;pages.push(p+' 0 R');objects.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents '+(p+1)+' 0 R >>','<< /Length '+ops.length+' >>\nstream\n'+ops+'endstream')
+ }
+ begin();
+ for(const [idx,t] of data.tables.entries()){
+  const widths=idx?[117,157,144,200,160]:[135,87,116,104,95,111,130];
+  function row(vals,head=false,alt=false){
+   const total=vals[0]==='TOTAL';
+   const lines=vals.map((v,i)=>plusFmt(v).match(new RegExp('.{1,'+Math.max(8,Math.floor((widths[i]-14)/8))+'}','gu'))||['']);
+   const count=Math.max(...lines.map(x=>x.length));
+   for(let line=0;line<count;){
+    if(!head&&y<73){finish();begin();heading()}
+    const take=Math.min(count-line,Math.max(1,Math.floor((y-54)/13))),h=take*13+11;
+    rect(32,y-h+5,778,h,head?'0.03 0.39 0.4':total?'0.83 0.94 0.93':alt?'0.94 0.96 0.98':'1 1 1');
+    let x=39;lines.forEach((parts,i)=>{parts.slice(line,line+take).forEach((s,j)=>txt(s,x,y-11-j*13,10,head||total,head?'1 1 1':'0.07 0.19 0.28'));x+=widths[i]});
+    y-=h;line+=take
+   }
+  }
+  function heading(){txt(t.title,32,y,13,true);y-=22;row(t.header,true)}
+  if(y<132){finish();begin()}heading();t.rows.forEach((r,i)=>row(r,false,i%2));
+  if(!t.rows.length){txt('Aucune dépense enregistrée sur la période accessible.',39,y-12);y-=24}y-=26
+ }
+ finish();objects[2]='<< /Type /Pages /Kids ['+pages.join(' ')+'] /Count '+pages.length+' >>';
+ let pdf='%PDF-1.4\n',xref='xref\n0 '+objects.length+'\n0000000000 65535 f \n';
+ for(let i=1;i<objects.length;i++){xref+=String(pdf.length).padStart(10,'0')+' 00000 n \n';pdf+=i+' 0 obj\n'+objects[i]+'\nendobj\n'}
+ return new Blob([pdf+xref+'trailer\n<< /Size '+objects.length+' /Root 1 0 R >>\nstartxref\n'+pdf.length+'\n%%EOF'],{type:'application/pdf'})
+}
+function exportFleet(data,type){
+ const link=document.createElement('a'),blob=type==='pdf'?fleetPDF(data):fleetExcel(data);
+ link.href=URL.createObjectURL(blob);link.download='ADKOUL_Parc_'+data.month+'.'+type;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+}
+// Interface V25. Les détails utilisent uniquement les données accessibles au profil courant.
+const plusNode=fleetElement;
+const plusDialog=$('plusDialog'),plusBody=$('plusBody'),bell=$('plusBell');
+let docsLoaded=false,plusReady=false;
+function plusOpen(title){
+ $('plusTitle').textContent=title;plusBody.replaceChildren();
+ if(!plusDialog.open)plusDialog.showModal();plusDialog.scrollTop=0
+}
+function plusButton(label,fn){
+ const b=plusNode('button',label,'secondary');b.type='button';b.onclick=fn;return b
+}
+function plusReset(){
+ plusReady=false;docsLoaded=false;bell.disabled=true;$('plusCount').hidden=true;
+ if(plusDialog.open)plusDialog.close();plusBody.replaceChildren();
+ if($('monthlyLink'))$('monthlyLink').hidden=true;
+}
+function plusInfo(title,description,action,fn,tone=''){
+ const item=plusNode('div','','plusItem '+tone),text=plusNode('div','');
+ text.append(plusNode('b',title),plusNode('small',description));item.append(text);
+ if(fn)item.append(plusButton(action,fn));plusBody.append(item)
+}
+function plusGo(tab,v){
+ plusDialog.close();activate(tab);
+ if(tab==='vehicles'&&v){
+  const details=$('v30Dossier'),picker=$('v30Body').querySelector('select');
+  if(!picker)return;details.open=true;picker.value=String(v.id);picker.dispatchEvent(new Event('change'));details.scrollIntoView({block:'start'})
+ }
+ if(tab==='oil'&&v){$('oilFilter').value=String(v.id);$('oilFilter').dispatchEvent(new Event('change'))}
+}
+const plusCan=tab=>!v26IsDirection()&&!document.querySelector('#nav [data-tab="'+tab+'"]').hidden;
+const plusDay=(d=new Date())=>new Date(+d+3600000).toISOString().slice(0,10);
+const plusDate=d=>String(d).slice(0,10).split('-').reverse().join('/');
+function plusAlerts(){
+ const items=[],today=Date.parse(plusDay());
+ const add=(v,title,desc,tab,rank)=>items.push({v,title,desc,tab,rank});
+ if(!v22Ready)add(null,'Sécurité','Registre inaccessible. Vérifiez les départs.',null,0);
+ else if(hasPermission('consulter_controles')||v26IsDirection()){
+  for(const a of v22Anomalies.filter(a=>a.statut==='OUVERTE')){
+   const v=vehicles.find(x=>String(x.id)===String(a.vehicule_id));
+   add(v,a.criticite==='BLOQUANTE'?'Départ bloqué':'Anomalie ouverte',a.question||a.description||'Anomalie n° '+a.id,'anomalies',a.criticite==='BLOQUANTE'?0:2)
+  }
+ }
+ for(const v of vehicles){
+  if(!fleetErrors.includes('vidanges')){
+   const oil=oilDue(v);
+   if(!oil||oil.warning||oil.overdue||(!oil.target&&!oil.dueDate)){
+    const detail=oil?[oil.target!=null?oil.target.toLocaleString('fr-FR')+' km':'',oil.dueDate?plusDate(oil.dueDate):''].filter(Boolean).join(' ou '):'';
+    add(v,!detail?'Vidange à renseigner':oil.overdue?'Vidange échue':'Vidange à prévoir',detail||'Vérifiez la dernière vidange et son intervalle.','oil',oil?.overdue?1:3)
+   }
+  }
+  if(!docsLoaded)continue;
+  const file=v30Rows.find(r=>String(r.vehicule_id)===String(v.id))||{},missing=[];
+  for(const [key,name] of [['expiration_assurance','Assurance'],['expiration_visite','Visite technique'],['expiration_vignette','Vignette']]){
+   const d=file[key];if(!d){missing.push(name);continue}
+   const delta=Math.round((Date.parse(d)-today)/86400000);
+   if(delta<=30)add(v,name,plusDate(d)+' · '+(delta<0?'Échéance dépassée':delta===0?'Expire aujourd’hui':'Échéance dans '+delta+' j'),'vehicles',delta<=0?1:2)
+  }
+  if(missing.length)add(v,'Dates à renseigner',missing.join(' · '),'vehicles',4)
+ }
+ if(!docsLoaded&&(hasPermission('gerer_vehicules')||hasPermission('consulter_controles')))add(null,'Échéances indisponibles','Impossible de consulter les dossiers administratifs.',null,2);
+ return items.sort((a,b)=>a.rank-b.rank)
+}
+function plusUpdate(){
+ if(!profile||!plusReady)return;
+ const n=plusAlerts().length;bell.disabled=false;$('plusCount').textContent=n>99?'99+':n;$('plusCount').hidden=!n;
+ bell.setAttribute('aria-label','Notifications · '+n);if($('monthlyLink'))$('monthlyLink').hidden=!plusCan('history')
+}
+function plusDetails(i){
+ plusOpen(['Véhicules','Disponibles','En mission','Bloqués','Anomalies ouvertes','Vidanges à suivre','Notifications'][i]);
+ if(i<4){
+  for(const v of vehicles){
+   const s=fleetState(v);if(i&&s.kind!==['','free','mission','blocked'][i])continue;
+   const expense=plusReady&&plusCan('history')&&canCost();
+   plusInfo(vehicleName(v),[v.marque_modele,vehicleKm(v).toLocaleString('fr-FR')+' km',s.label].filter(Boolean).join(' · '),'Dépenses',expense?()=>monthly(v.id):null,s.blocked?'urgent':'')
+  }
+  if(i===1&&vehicles.some(v=>fleetState(v).kind==='unknown'))plusBody.append(plusNode('p','Disponibilité à vérifier pour certains véhicules.'));
+ }else{
+  for(const a of plusAlerts()){
+   if(i===4&&a.tab!=='anomalies'||i===5&&a.tab!=='oil')continue;
+   const can=a.tab&&plusCan(a.tab);
+   plusInfo((a.v?vehicleName(a.v)+' · ':'')+a.title,a.desc,a.tab==='vehicles'?'Dossier':a.tab==='oil'?'Vidanges':'Anomalies',can?()=>plusGo(a.tab,a.v):null,a.rank<=1?'urgent':'')
+  }
+  if(i===4&&!v22Ready||i===5&&fleetErrors.includes('vidanges'))plusBody.append(plusNode('p','Données indisponibles.'));
+ }
+ if(!plusBody.childElementCount)plusBody.append(plusNode('p','Aucun élément à afficher.'));
+ if(i===6)plusBody.append(plusNode('small','Les dates manquantes sont regroupées par véhicule. Les échéances apparaissent 30 jours avant la date saisie.'))
+}
+bell.onclick=()=>{plusUpdate();plusDetails(6)};
+$('plusClose').onclick=()=>plusDialog.close();
+
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)plusUpdate()});
+const canCost=()=>v26IsDirection()||['consulter_factures','gerer_reparations','gerer_vidanges','gerer_carburant','consulter_carburant'].some(hasPermission);
+function reportData(month,id){
+ const all=v26IsDirection()||hasPermission('consulter_factures'),allowRepair=all||hasPermission('gerer_reparations'),allowOil=all||hasPermission('gerer_vidanges'),allowFuel=hasPermission('gerer_carburant')||hasPermission('consulter_carburant');
+ const cols=[['Réparations',histories.reparations,'date_reparation',r=>r.cout,allowRepair&&!fleetErrors.includes('reparations')],['Entretiens',v21Services,'date_entretien',r=>r.cout,allowRepair&&v21Ready],['Vidanges',histories.vidanges,'date_vidange',r=>oilExtra(r).cout,allowOil&&!fleetErrors.includes('vidanges')],['Carburant',v27Rows,'date_ravitaillement',r=>r.montant,allowFuel&&v27OK]];
+ const controlOK=(hasPermission('consulter_controles')||v26IsDirection())&&!fleetErrors.includes('controles');
+ const notes=[],rows=[],details=[];
+ let missing=0;
+ const skipped=cols.filter(c=>!c[4]).map(c=>c[0]);if(!controlOK)skipped.push('Contrôles');
+ if(skipped.length)notes.push('Rubriques indisponibles ou non autorisées : '+skipped.join(', ')+'.');
+ if(cols.some(c=>c[4]&&c[1]?.length>=500)||histories.controles?.length>=500||vehicles.length>=500)notes.push('Limite de lecture atteinte. Synthèse partielle des données chargées.');
+ for(const v of vehicles){
+  if(id&&String(v.id)!==String(id))continue;
+  const match=r=>String(v.id)===String(r.vehicule_id),name=String(vehicleName(v));
+  let controls=controlOK?0:null;
+  if(controlOK)for(const r of histories.controles.filter(match)){
+   let q=r.questionnaire;try{if(typeof q==='string')q=JSON.parse(q)}catch{q=null}
+   const date=new Date(q?.date_controle||r.cree_le);if(!Number.isNaN(+date)&&plusDay(date).startsWith(month))controls++
+  }
+  const sums=cols.map(([category,records,dateKey,cost,ok])=>{
+   if(!ok)return null;
+   let sum=0;
+   for(const r of records.filter(match)){
+    if(!String(r[dateKey]).startsWith(month+'-'))continue;
+    const raw=cost(r),value=raw==null||String(raw).trim()===''||!Number.isFinite(+raw)?null:+raw;
+    if(value===null)missing++;else sum+=value;
+    details.push([String(r[dateKey]).slice(0,10),name,category,String(r.numero_facture||oilExtra(r).facture||'—'),value])
+   }
+   return Math.round(sum*100)/100
+  });
+  rows.push([name,controls,...sums,sums.every(x=>x===null)?null:Math.round(sums.reduce((a,b)=>a+(b||0),0)*100)/100])
+ }
+ if(missing)notes.push(missing+' montant(s) non renseigné(s), exclus du total.');
+ if(rows.length)rows.push(['TOTAL',...rows[0].slice(1).map((_,i)=>rows[0][i+1]===null?null:Math.round(rows.reduce((a,r)=>a+r[i+1],0)*100)/100)]);
+ details.sort((a,b)=>a[0].localeCompare(b[0]));details.forEach(r=>r[0]=plusDate(r[0]));
+ const title='Rapport mensuel du parc · '+month.split('-').reverse().join('/');
+ return {title,month,notes,tables:[{title:'Dépenses par véhicule (FCFA)',header:['Véhicule','Contrôles','Réparations','Entretiens','Vidanges','Carburant','Total FCFA'],rows},{title:'Détail des dépenses',header:['Date','Véhicule','Nature','Facture','Montant FCFA'],rows:details}]}
+}
+const plusFmt=n=>n==null?'—':typeof n==='number'?n.toLocaleString('fr-FR',{maximumFractionDigits:2}):String(n);
+function monthly(id=''){
+ if(!plusReady||!(plusCan('history')||v26IsDirection()))return;
+ plusOpen('Rapport mensuel');
+ const filters=plusNode('div','','plusFilters'),month=plusNode('input',''),select=plusNode('select',''),out=plusNode('div','');
+ month.type='month';month.value=plusDay().slice(0,7);month.setAttribute('aria-label','Mois du rapport');select.setAttribute('aria-label','Véhicule');
+ select.add(new Option('Tous les véhicules',''));vehicles.forEach(v=>select.add(new Option(vehicleName(v),v.id)));select.value=String(id);
+ filters.append(month,select);plusBody.append(filters,out);
+ function draw(){
+  out.replaceChildren();
+  if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month.value)){out.textContent='Sélectionnez un mois.';return}
+  const data=reportData(month.value,select.value);
+  if(!data.tables[0].rows.length){out.textContent='Aucun véhicule accessible.';return}
+  const tools=plusNode('div','','plusFilters');
+  tools.append(plusButton('Télécharger le PDF',()=>exportFleet(data,'pdf')),plusButton('Télécharger Excel',()=>exportFleet(data,'xlsx')));out.append(tools);
+  for(const note of data.notes)out.append(plusNode('p',note,'plusWarn'));
+  for(const t of data.tables){
+   out.append(plusNode('h3',t.title));if(!t.rows.length){out.append(plusNode('p','Aucune dépense enregistrée sur la période accessible.'));continue}
+   const wrap=plusNode('div','','tablewrap'),table=plusNode('table','');
+   for(const [i,row] of [t.header,...t.rows].entries()){
+    const tr=table.insertRow();for(const v of row)tr.append(plusNode(i?'td':'th',plusFmt(v)));
+    if(row[0]==='TOTAL')tr.className='plusTotal'
+   }
+   wrap.append(table);out.append(wrap)
+  }
+ }
+ month.onchange=select.onchange=draw;draw()
+}
+async function render(s){plusReset();session=s;$('login').hidden=!!s;$('app').hidden=!s;if(!s)return;const {data,error}=await sb.from('profils').select('*').eq('id',s.user.id).maybeSingle();if(error||!data?.actif){$('app').hidden=true;$('login').hidden=false;$('loginMsg').textContent='Profil inactif ou inaccessible : '+(error?.message||'contactez l’administrateur');await sb.auth.signOut();return}profile=data;document.body.classList.toggle('v26direction',v26IsDirection());document.body.classList.remove('v26history');profile.permissions=[];if(!data.administrateur_principal){const {data:grants,error:grantsError}=await sb.from('autorisations').select('permission,autorise').eq('utilisateur_id',s.user.id);if(grantsError)displayError(grantsError,'Lecture des permissions');else profile.permissions=(grants||[]).filter(x=>x.autorise).map(x=>x.permission)}const fullName=String(data.nom_complet||'').trim();$('who').textContent=fullName||s.user.email;document.querySelector('.profile-bar .avatar').textContent=(fullName||s.user.email).split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase();$('role').textContent=data.administrateur_principal?'Administrateur principal':'Utilisateur autorisé';$('users').querySelector('form').hidden=!data.administrateur_principal;applyV5Access();await load()}
 const recoveryURL='https://ahlam350.github.io/adkoul-controle-maintenance/';
 let requesting=false,changing=false,busy=false,recovered=false;
 const authNote=(message,problem=false)=>{$('loginMsg').textContent=message;$('loginMsg').classList.toggle('problem',problem)};
@@ -1785,7 +2052,7 @@ const now=new Date();const local=new Date(now.getTime()-now.getTimezoneOffset()*
  const btn=(label,fn)=>{const e=make('button',label,'secondary');e.type='button';e.onclick=fn;return e};
  const tab=id=>nav.querySelector('[data-tab="'+id+'"]');
  const brand=make('div','','brandFleet'),logo=document.querySelector('.adkoul-logo').cloneNode();
- logo.className='';const brandText=make('div','ADKOUL');brandText.append(make('small','Gestion du parc · V24'));brand.append(logo,brandText);
+ logo.className='';const brandText=make('div','ADKOUL');brandText.append(make('small','Gestion du parc · V25'));brand.append(logo,brandText);
  const icon=d=>{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),p=document.createElementNS(svg.namespaceURI,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','20');svg.setAttribute('height','20');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.7');svg.setAttribute('aria-hidden','true');p.setAttribute('d',d);svg.append(p);return svg};
  const groups=[];
  function group(name,ids,d){const box=make('details'),title=make('summary',name);title.prepend(icon(d));box.append(title,...ids.map(tab));groups.push(box);return box}
@@ -1799,6 +2066,7 @@ const now=new Date();const local=new Date(now.getTime()-now.getTimezoneOffset()*
  group('Maintenance',['anomalies','repairs','oil'],'M21 5l-4 4-3-3 4-4a6 6 0 0 0-8 8L3 17a3 3 0 0 0 4 4l7-7a6 6 0 0 0 7-9Z'),fuel,
  group('Rapports',['history'],'M3 3v18h18M8 16v-5m5 5V6m5 10V9'),
  group('Administration',['users'],'M16 21v-2a6 6 0 0 0-12 0v2 M14 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M18 4q5 3 0 6m0 4q4 1 4 7'));
+ const monthlyLink=make('a','Rapport mensuel');monthlyLink.id='monthlyLink';monthlyLink.href='#rapport-mensuel';monthlyLink.hidden=true;monthlyLink.onclick=e=>{e.preventDefault();body.classList.remove('drawer');monthly()};tab('history').after(monthlyLink);plusUpdate();
  const shade=make('div');shade.id='shade';nav.before(shade);
  const menu=btn('☰',()=>{body.classList.toggle(mobile.matches?'drawer':'folded');if(mobile.matches&&body.classList.contains('drawer'))home.focus()});menu.id='menuToggle';menu.setAttribute('aria-label','Menu');menu.setAttribute('aria-controls','nav');
  const mobile=matchMedia('(max-width:1120px)');mobile.addEventListener('change',()=>body.classList.remove('folded','drawer'));
