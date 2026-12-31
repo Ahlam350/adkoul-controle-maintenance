@@ -746,6 +746,97 @@ body.v26direction #notice{padding:6px 12px!important;margin:6px 0!important;font
 #app>.profile-bar button{font-family:"Segoe UI",Arial,sans-serif!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important;line-height:1.35!important;padding:7px 12px!important;min-height:34px!important}
 #app #nav button:focus-visible,#app>.profile-bar button:focus-visible{outline:2px solid #176c9a;outline-offset:2px}
 @media(max-width:800px){#app #nav{justify-content:flex-start!important}#app #nav button{font-size:13px!important;padding:7px 9px!important}}
+</style><style>
+/* ADKOUL — interface V23 */
+@media screen{
+body{background:#f4f7fb!important}
+body:has(#app:not([hidden])) .adkoul-topbar{display:none!important}
+body main:has(#app:not([hidden])){max-width:1600px!important;width:100%!important;padding:22px clamp(16px,3vw,44px) 44px!important;margin:auto!important}
+body:not(.v26direction):has(#app:not([hidden])):not(.folded){padding-left:244px!important}
+body:not(.v26direction) #app #nav{position:fixed!important;inset:0 auto 0 0!important;z-index:1100!important;display:block!important;width:244px!important;height:100dvh!important;max-height:none!important;background:#102d47!important;border:0!important;margin:0!important;border-radius:0!important;overflow:auto!important;padding:24px 14px!important;color:white;box-shadow:none!important}
+body.folded #app #nav,body.v26direction #menuToggle,body.v26direction #pageLine,#shade{display:none!important}
+#app #nav .brandFleet{display:flex;align-items:center;gap:12px;padding:0 8px 26px;font-size:20px;font-weight:700;letter-spacing:1px}
+.brandFleet img{width:45px!important;height:45px!important;border-radius:50%;background:white}
+#nav .brandFleet small{font-weight:400;letter-spacing:0;display:block;color:#bed4e4;font-size:12px}
+#nav .navLabel{display:block;margin:20px 12px 12px;color:#abc2d6;letter-spacing:1.5px;font-size:11px}
+#app #nav details{border:0!important;background:none!important;padding:0!important;margin:0!important;box-shadow:none}
+#app #nav details>summary,#app #nav button[data-tab]{display:flex!important;align-items:center;gap:11px;background:none!important;color:#e0eaf4!important;border:none!important;border-radius:9px!important;font:500 14px/1.4 "Segoe UI",Arial,sans-serif!important;margin:3px 0!important;width:100%!important;justify-content:flex-start;padding:12px!important;box-shadow:none!important;cursor:pointer;text-align:left;white-space:normal;list-style:none}
+#app #nav summary::-webkit-details-marker{display:none}
+#app #nav summary:after{content:'›';margin-left:auto;font-size:19px}
+#app #nav details[open] summary:after{transform:rotate(90deg)}
+#app #nav details button[data-tab]{padding:9px 8px 9px 42px!important;font-size:13px!important}
+#app #nav details>summary:hover,#app #nav button[data-tab]:hover{background:#224762!important}
+#app #nav button[data-tab].active{background:#087e80!important;color:white!important}
+#app #nav [hidden],#app #nav button[data-tab][hidden],#app #pageLine [hidden],#inspectionForm [hidden],#app .fleetPages[hidden],#app tr.fleetOff{display:none!important}
+#app>.profile-bar{display:flex!important;align-items:center!important;flex-wrap:wrap;gap:14px!important;padding:14px 18px!important;margin:0 0 24px!important;min-height:64px!important;border:1px solid #dee7ed!important;background:white!important;border-radius:14px!important}
+#app>.profile-bar .identity{flex:1;min-width:0;gap:10px}
+#app .profile-actions{display:flex!important;gap:8px;flex-wrap:wrap}
+#app>.profile-bar button,#app #menuToggle{font-size:13px!important;padding:10px 12px!important;margin:0!important}
+#app #menuToggle{font-size:19px!important;line-height:1}
+#pageLine,.fleetPages,#controlSteps{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0}
+#pageLine h1{color:#162f49;font:700 clamp(24px,2vw,32px)/1.25 "Segoe UI",Arial,sans-serif;margin:0;letter-spacing:-.6px}
+#app #pageLine button,#app #nextControl,#app #inspectionForm button[type=submit],#login #loginBtn{background:#007c79!important;color:white!important;border:none!important;border-radius:9px!important;padding:13px 18px!important;margin:0!important}
+#app .panel .card,#app #dashboard .card,#app #v26Direction .v261chart{background:white!important;border:1px solid #dee7ee!important;box-shadow:0 3px 6px #17375104!important;padding:clamp(16px,2vw,25px)!important;border-radius:15px!important;margin:0 0 20px!important;height:auto!important;max-height:none!important;min-width:0}
+#app #dashboard .card:before,#app #dashboard h2:before,#app #dashboard .stat:before{display:none!important}
+#app #dashboard>.grid,#app #dashboard .v5-chart,#app #dashboard .v17-bottom{display:grid!important;gap:18px!important;margin:0 0 20px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#app #dashboard>.grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+#app #dashboard .stat{background:white!important;border:1px solid #dbe6ed!important;border-left:5px solid #098780!important;border-radius:14px!important;box-shadow:none!important;color:#506882!important;padding:20px!important;font-size:15px!important;min-height:100px!important}
+#app #dashboard .stat:nth-child(2){border-left-color:#5286ce!important}
+#app #dashboard .stat:nth-child(3){border-left-color:#e49b33!important}
+#app #dashboard .stat b{color:#163450!important;margin-top:9px!important;font-size:29px!important}
+#app #dashboard .v5-chart>.card,#app #dashboard .v17-bottom>.card{margin:0!important}
+#app #dashboard .card h2,#app .panel .card h2{font:650 18px/1.4 "Segoe UI",Arial,sans-serif!important;margin:0 0 14px!important;color:#183854!important}
+#app #dashboard .card p,#app #dashboard .v5-bar,#app #dashboard .v17-legend div,#app #dashboard .v5-bar small{font-size:14px!important;line-height:1.55!important;margin:8px 0!important}
+#app #dashboard .v17-donut{width:124px!important;height:124px!important;flex:0 0 124px!important}
+#app #dashboard .v17-donut>div{width:94px!important;height:94px!important}
+#app #dashboard .v17-donut small{font-size:12px!important}
+#app #dashboard .v17-breakdown-inner{flex-wrap:wrap;gap:16px!important}
+#app #dashboard #alerts{max-height:235px!important;overflow:auto}
+#app .panel form .grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;margin-bottom:20px!important}
+#app .panel form .grid>div{min-width:0}
+#app .panel input:not([type=checkbox]):not([type=radio]),#app .panel select,#app .panel textarea{font-size:15px!important;min-height:43px!important;padding:10px!important;max-width:100%}
+#app .panel th,#app .panel td{font-size:14px!important;padding:13px 12px!important;line-height:1.45!important}
+#app .panel .tablewrap{overflow-x:auto}
+#app #controlTitle{margin:12px 0 22px;color:#087a78;background:#edf8f6;padding:14px;border-radius:10px;font-weight:650}
+#controlReview{white-space:pre-line;line-height:1.85;overflow-wrap:anywhere;margin:18px 0}
+#app .fleetPages input{max-width:300px}
+#app #v26Direction .v261charts,#app #v26Direction .v26grid{gap:18px!important;margin:18px 0!important}
+#app #v26Direction .v261line{font-size:14px!important;margin:12px 0!important}
+#app #v26Direction .v26grid>div{padding:18px!important}
+#app #v26Direction .v26nav button{font-size:14px!important;padding:11px 15px!important}
+@media(max-width:1120px){
+body:not(.v26direction):has(#app:not([hidden])):not(.folded){padding-left:0!important}
+body:not(.v26direction):not(.drawer) #app #nav{display:none!important}
+body.drawer:not(.v26direction) #app #shade{display:block!important;position:fixed;inset:0;z-index:1099;background:#0e294b75}
+}
+@media(max-width:800px){
+#app #dashboard>.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+#app #dashboard .stat{padding:15px!important;min-height:84px!important;font-size:14px!important}
+#app #dashboard .v5-chart,#app #dashboard .v17-bottom,#app .panel form .grid{grid-template-columns:minmax(0,1fr)!important}
+#app>.profile-bar .profile-actions{width:100%;justify-content:space-between;gap:5px}
+#app>.profile-bar .profile-actions button{font-size:12px!important;padding:9px 6px!important}
+#app>.profile-bar{padding:12px!important}
+#app .profile-info{min-width:0;overflow-wrap:anywhere}
+#app #who{white-space:normal!important;overflow-wrap:anywhere}
+#app .q{display:grid!important;grid-template-columns:1fr!important;gap:8px}
+#app .q>*{grid-column:1!important;width:100%!important}
+}}
+@media print{#menuToggle,#pageLine,.fleetPages,#controlSteps,#shade,#nav{display:none!important}}
+@media screen{
+#app #inspectionForm [hidden],#app #inspectionForm>.grid[hidden],#app #controlSteps button[hidden]{display:none!important}
+#app>.profile-bar .profile-actions button{background:#f3f7fa!important;color:#24455c!important;border:1px solid #d7e3ed!important;box-shadow:none!important}
+#app>.profile-bar .profile-actions #logout{color:#a43131!important}
+#app>.profile-bar .profile-actions button:hover{background:#e5f4f4!important}
+#app #dashboard .v17-alerts #alerts p{font-size:14px!important}
+#app #controlSteps{margin-bottom:0}
+}
+@media screen and (max-width:800px){
+#app>.profile-bar,#app>.profile-bar .profile-actions{flex-direction:row!important;align-items:center!important}
+#app>.profile-bar .profile-actions button{width:auto!important;flex:1 1 auto!important;white-space:nowrap}
+#app>.profile-bar .identity{width:auto!important}
+#app>.profile-bar .avatar{width:34px!important;height:34px!important;font-size:13px!important}
+#app>.profile-bar .identity-line{white-space:normal!important}
+}
 </style></head><body>
 <header class="adkoul-topbar"><div class="adkoul-brand"><img class="adkoul-logo" src="data:image/webp;base64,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" alt="Logo officiel ONG ADKOUL"><div class="adkoul-brand-copy"><strong>ONG ADKOUL</strong><span>Contrôle et maintenance des véhicules</span></div></div><span class="adkoul-product">Gestion du parc automobile</span></header>
 <main>
@@ -762,7 +853,7 @@ body.v26direction #notice{padding:6px 12px!important;margin:6px 0!important;font
 <p id="notice" role="status"></p>
 <div id="v26Direction"></div><section id="dashboard" class="panel"><div class="grid">
 <div class="stat">Véhicules<b id="sVehicles">—</b></div><div class="stat">Contrôles<b id="sControls">—</b></div><div class="stat">Réparations<b id="sRepairs">—</b></div><div class="stat">Vidanges<b id="sOil">—</b></div>
-</div><div class="v5-chart"><div class="card"><h2>Activité du parc</h2><p class="muted">Synthèse des opérations enregistrées</p><div id="v5Activity" class="v5-bars" role="img" aria-label="Répartition des opérations"></div></div><div class="card"><h2>Situation des véhicules</h2><p class="muted">État actuel du parc</p><div id="v5Fleet" class="v5-bars" role="img" aria-label="Véhicules disponibles et en mission"></div></div></div><div class="v17-bottom"><div class="card v17-breakdown"><h2>Répartition des opérations</h2><div class="v17-breakdown-inner"><div class="v17-donut" id="v17Donut" role="img" aria-label="Répartition des contrôles, réparations et vidanges"><div><strong id="v17Total">—</strong><small>Opérations</small></div></div><div class="v17-legend"><div><i class="v17-dot blue"></i>Contrôles : <strong id="v17Controls">—</strong></div><div><i class="v17-dot orange"></i>Réparations : <strong id="v17Repairs">—</strong></div><div><i class="v17-dot green"></i>Vidanges : <strong id="v17Oils">—</strong></div></div></div></div><div class="card v17-alerts"><h2>Alertes vidange</h2><p class="v17-alert-desc">Échéance indicative calculée à 3 000 km après la dernière vidange renseignée.</p><div id="alerts"></div></div></div><div class="card"><h2>🛡️ Aptitude au départ — V22</h2><p class="muted">Disponibilité administrative et aptitude à circuler sont deux notions différentes.</p><div id="v22FleetSafety">Contrôle de sécurité en cours…</div></div></section>
+</div><div class="v5-chart"><div class="card"><h2>Activité du parc</h2><p class="muted">Synthèse des opérations enregistrées</p><div id="v5Activity" class="v5-bars" role="img" aria-label="Répartition des opérations"></div></div><div class="card"><h2>Situation des véhicules</h2><p class="muted">État actuel du parc</p><div id="v5Fleet" class="v5-bars" role="img" aria-label="Véhicules disponibles et en mission"></div></div></div><div class="v17-bottom"><div class="card v17-breakdown"><h2>Répartition des opérations</h2><div class="v17-breakdown-inner"><div class="v17-donut" id="v17Donut" role="img" aria-label="Répartition des contrôles, réparations et vidanges"><div><strong id="v17Total">—</strong><small>Opérations</small></div></div><div class="v17-legend"><div><i class="v17-dot blue"></i>Contrôles : <strong id="v17Controls">—</strong></div><div><i class="v17-dot orange"></i>Réparations : <strong id="v17Repairs">—</strong></div><div><i class="v17-dot green"></i>Vidanges : <strong id="v17Oils">—</strong></div></div></div></div><div class="card v17-alerts"><h2>Alertes vidange</h2><p class="v17-alert-desc">Échéance indicative calculée à 3 000 km après la dernière vidange renseignée.</p><div id="alerts"></div></div></div><div class="card"><h2>Aptitude au départ</h2><p class="muted">Disponibilité administrative et aptitude à circuler sont deux notions différentes.</p><div id="v22FleetSafety">Contrôle de sécurité en cours…</div></div></section>
 <section id="vehicles" class="panel" hidden><div class="card"><h2>Ajouter / modifier un véhicule</h2><form id="vehicleForm">
 <div class="grid"><div><label>Immatriculation *</label><input name="immatriculation" required></div><div><label>Marque / modèle *</label><input name="marque_modele" required></div><div><label>Kilométrage actuel *</label><input name="kilometrage_actuel" type="number" min="0" step="1" required></div><div><label>Dernière vidange (km)</label><input name="kilometrage_derniere_vidange" type="number" min="0" step="1"></div></div>
 <button type="submit">Enregistrer le véhicule</button><button type="reset" class="secondary">Effacer</button></form></div><div class="card"><h2>Parc automobile</h2><div class="tablewrap"><table><thead><tr><th>Immatriculation</th><th>Modèle</th><th>Kilométrage</th><th>Vidange à</th><th>Action</th></tr></thead><tbody id="vehiclesRows"></tbody></table></div></div><details class="card" id="v30Dossier"><summary>Dossiers administratifs</summary><div id="v30Body"></div></details></section>
@@ -796,7 +887,7 @@ body.v26direction #notice{padding:6px 12px!important;margin:6px 0!important;font
 <section id="users" class="panel" hidden><div class="card"><h2>Utilisateurs et permissions</h2><form id="v25Create"><h3>Ajouter un utilisateur</h3><div class="grid"><div><label>Nom complet</label><input name="name" required maxlength="200"></div><div><label>Fonction</label><input name="role" required maxlength="200"></div><div><label>Email</label><input name="email" type="email" required></div><div><label>Mot de passe initial (12 caractères minimum)</label><input name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password" required></div></div><button>Ajouter l'utilisateur</button></form><p class="muted">Les comptes supprimés de la liste active sont désactivés ; leurs historiques sont conservés.</p><form id="v25Edit" hidden><h3 id="v25EditTitle"></h3><input type="hidden" name="id"><div id="v25Identity"><label>Nom complet</label><input name="name" maxlength="200"><label>Fonction</label><input name="role" maxlength="200"></div><div id="v25Password"><label>Nouveau mot de passe (12 caractères minimum)</label><input name="password" type="password" minlength="12" maxlength="72" autocomplete="new-password"></div><button>Enregistrer</button><button type="button" class="secondary" id="v25Cancel">Annuler</button></form><div id="userList"></div><div id="v5Permissions" aria-live="polite"></div>
 <h3 hidden>Attribuer une permission à un utilisateur existant</h3><form id="permissionForm" hidden><div class="grid"><div><label>Profil *</label><select id="permissionUser" name="utilisateur_id" required></select></div><div><label>Permission *</label><select id="permissionName" name="permission" required></select></div><div><label>Décision</label><select name="autorise"><option value="true">Autoriser</option><option value="false">Refuser</option></select></div></div><button type="submit">Enregistrer la permission</button></form>
 <p class="muted">Cette opération dépend des politiques RLS de la table <code>autorisations</code>. Les profils non administrateurs ne doivent pas pouvoir s'accorder eux-mêmes des droits.</p></div></section>
-</div><section id="recordDetail" hidden aria-label="Fiche détaillée imprimable"><div class="detail-header"><h2 id="detailTitle">Fiche de contrôle</h2><div class="no-print"><button type="button" id="printDetail">Imprimer / PDF</button><button type="button" id="closeDetail" class="secondary">Fermer</button></div></div><p class="print-only">ADKOUL — Contrôle et maintenance des véhicules</p><div id="detailBody"></div><p class="muted">Document généré depuis les informations enregistrées dans Supabase. Les champs non renseignés sont indiqués comme tels.</p></section></main><footer>ADKOUL • Application indépendante • V22 — sécurité des départs</footer>
+</div><section id="recordDetail" hidden aria-label="Fiche détaillée imprimable"><div class="detail-header"><h2 id="detailTitle">Fiche de contrôle</h2><div class="no-print"><button type="button" id="printDetail">Imprimer / PDF</button><button type="button" id="closeDetail" class="secondary">Fermer</button></div></div><p class="print-only">ADKOUL — Contrôle et maintenance des véhicules</p><div id="detailBody"></div><p class="muted">Document généré depuis les informations enregistrées dans Supabase. Les champs non renseignés sont indiqués comme tels.</p></section></main><footer>ADKOUL • Contrôle et maintenance • Interface V23</footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 'use strict';
@@ -1470,6 +1561,95 @@ const now=new Date();const local=new Date(now.getTime()-now.getTimezoneOffset()*
     if(typeof MutationObserver==='function'){var observer=new MutationObserver(refresh);counters.forEach(function(el){observer.observe(el,{childList:true,characterData:true,subtree:true})})}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+<script>
+/* V23 — présentation uniquement. Les accès restent gérés par applyV5Access. */
+(()=>{
+ const nav=$('nav'),app=$('app'),body=document.body,phase=$('phase'),f=$('inspectionForm');
+ const make=(tag,label='',cls='')=>{const e=document.createElement(tag);e.textContent=label;e.className=cls;return e};
+ const btn=(label,fn)=>{const e=make('button',label,'secondary');e.type='button';e.onclick=fn;return e};
+ const tab=id=>nav.querySelector('[data-tab="'+id+'"]');
+ const brand=make('div','','brandFleet'),logo=document.querySelector('.adkoul-logo').cloneNode();
+ logo.className='';const brandText=make('div','ADKOUL');brandText.append(make('small','Gestion du parc · V23'));brand.append(logo,brandText);
+ const icon=d=>{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),p=document.createElementNS(svg.namespaceURI,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','20');svg.setAttribute('height','20');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.7');svg.setAttribute('aria-hidden','true');p.setAttribute('d',d);svg.append(p);return svg};
+ const groups=[];
+ function group(name,ids,d){const box=make('details'),title=make('summary',name);title.prepend(icon(d));box.append(title,...ids.map(tab));groups.push(box);return box}
+ tab('anomalies').textContent='Anomalies';tab('fuel').textContent='Carburant';tab('inspection').textContent='Contrôles';
+ const home=tab('dashboard'),control=tab('inspection'),fuel=tab('fuel');
+ home.prepend(icon('M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z'));
+ control.prepend(icon('M8 5H5v16h14V5h-3 M8 3h8v4H8z M8 14l3 3 5-6'));
+ fuel.prepend(icon('M3 21h12M5 21V3h9v18M5 10h9m0 3h2q2 0 2 2v2a2 2 0 0 0 4 0V9l-4-5'));
+ nav.replaceChildren(brand,make('span','MENU PRINCIPAL','navLabel'),home,
+ group('Parc automobile',['vehicles','chauffeurs'],'M3 17V10l3-6h12l3 6v7H3M3 10h18M6 14h2m8 0h2M5 17v3m14-3v3'),control,
+ group('Maintenance',['anomalies','repairs','oil'],'M21 5l-4 4-3-3 4-4a6 6 0 0 0-8 8L3 17a3 3 0 0 0 4 4l7-7a6 6 0 0 0 7-9Z'),fuel,
+ group('Rapports',['history'],'M3 3v18h18M8 16v-5m5 5V6m5 10V9'),
+ group('Administration',['users'],'M16 21v-2a6 6 0 0 0-12 0v2 M14 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M18 4q5 3 0 6m0 4q4 1 4 7'));
+ const shade=make('div');shade.id='shade';nav.before(shade);
+ const menu=btn('☰',()=>{body.classList.toggle(mobile.matches?'drawer':'folded');if(mobile.matches&&body.classList.contains('drawer'))home.focus()});menu.id='menuToggle';menu.setAttribute('aria-label','Menu');menu.setAttribute('aria-controls','nav');
+ const mobile=matchMedia('(max-width:1120px)');mobile.addEventListener('change',()=>body.classList.remove('folded','drawer'));
+ document.querySelector('.profile-bar').prepend(menu);
+ function close(){body.classList.remove('drawer')}
+ shade.onclick=close;nav.addEventListener('click',e=>{if(e.target.closest('button'))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&body.classList.contains('drawer')){close();menu.focus()}});
+ const line=make('div'),heading=make('h1'),start=btn('＋ Nouveau contrôle',()=>control.click());line.id='pageLine';line.append(heading,start);$('notice').after(line);
+ function sync(){
+  const active=nav.querySelector('button.active')||home;
+  for(const box of groups){box.hidden=!box.querySelector('button:not([hidden])');if(box.contains(active))box.open=true}
+  heading.textContent=active.textContent;start.hidden=active!==home||control.hidden;
+ }
+ new MutationObserver(sync).observe(nav,{attributes:true,subtree:true,attributeFilter:['class']});
+ new MutationObserver(sync).observe(control,{attributes:true,attributeFilter:['hidden']});
+ sync();
+ const info=f.querySelector('.grid'),questions=$('questions'),submit=f.querySelector('[type=submit]'),review=make('div'),title=make('div'),actions=make('div');
+ const parts=[[info,$('vehicleMissionStatus')],[...f.children].slice(2,-3),[review,...[...f.children].slice(-3)]];
+ title.id='controlTitle';title.setAttribute('aria-live','polite');review.id='controlReview';actions.id='controlSteps';f.prepend(title);questions.after(review);
+ let current=0;
+ const prev=btn('← Précédent',()=>show(current-1)),next=btn('Continuer →',advance);next.id='nextControl';actions.append(prev,next);f.append(actions);
+ function show(i,scroll=true){
+  current=i;parts.forEach((nodes,k)=>nodes.forEach(n=>n.hidden=i!==k));
+  title.textContent='Étape '+(i+1)+' sur 3 · '+['Véhicule et chauffeur','Vérifications mécaniques','Récapitulatif et observations'][i];prev.hidden=i===0;next.hidden=i===2;
+  if(i===2){
+   const pick=f.elements.vehicule_id;
+   const defects=[...questions.querySelectorAll('select')].filter(x=>x.value==='non').map(x=>'• '+x.dataset.question+' — '+x.nextElementSibling.value);
+   review.textContent=[phase.selectedOptions[0].text+' · '+(pick.selectedOptions[0]?.text||''),'Chauffeur : '+f.elements.conducteur.value,'Mission : '+(f.elements.reference_mission.value||'—'),'Date : '+f.elements.date_controle.value.replace('T',' '),f.elements.kilometrage.value+' km · '+f.elements.carburant_litres.value+' litres',$('questionSummary').textContent,...defects].join('\n');
+  }
+  if(scroll)f.scrollIntoView({block:'start'});
+ }
+ function advance(){
+  const root=current===0?info:questions;
+  for(const field of root.querySelectorAll('input,select,textarea')){
+   if(field.tagName==='TEXTAREA')field.setCustomValidity(field.required&&!field.value.trim()?'Précisez le défaut constaté.':'');
+   if(!field.validity.valid){const d=field.closest('details');if(d)d.open=true;field.reportValidity();return}
+  }
+  show(current+1)
+ }
+ f.addEventListener('input',e=>e.target.setCustomValidity?.(''));
+ questions.addEventListener('change',e=>{if(e.target.matches('select'))e.target.nextElementSibling.setCustomValidity('')});
+ f.addEventListener('keydown',e=>{if(current<2&&e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();advance()}});
+ f.addEventListener('invalid',e=>{const i=info.contains(e.target)?0:questions.contains(e.target)?1:2;if(i<current)show(i);const d=e.target.closest('details');if(d)d.open=true},true);
+ f.addEventListener('submit',e=>{if(current!==2){e.preventDefault();e.stopImmediatePropagation();advance()}},true);
+ f.addEventListener('reset',()=>{show(0,false);questions.querySelectorAll('textarea').forEach(t=>t.setCustomValidity(''));setTimeout(()=>{const allowed=[...phase.options].find(o=>!o.disabled);if(allowed&&phase.selectedOptions[0]?.disabled)phase.value=allowed.value;refreshMissionLink()},0)});
+ show(0,false);
+ new MutationObserver(()=>{if(app.hidden){close();f.reset();review.textContent=''}}).observe(app,{attributes:true,attributeFilter:['hidden']});
+ function paginate(tbody,searchable){
+  const wrap=tbody.closest('.tablewrap');if(!wrap)return;
+  const tools=make('div','','fleetPages'),input=make('input'),status=make('span');let page=0;
+  const back=btn('Précédent',()=>{page--;update()}),more=btn('Suivant',()=>{page++;update()});
+  input.type='search';input.placeholder='Immatriculation ou modèle…';input.setAttribute('aria-label','Rechercher un véhicule');input.oninput=()=>{page=0;update()};
+  if(searchable)tools.append(input);tools.append(back,status,more);wrap.before(tools);
+  function update(){
+   const all=[...tbody.rows],q=input.value.trim().toLowerCase(),filtered=all.filter(r=>!q||r.textContent.toLowerCase().includes(q)),count=Math.max(1,Math.ceil(filtered.length/10));
+   page=Math.min(page,count-1);const visible=new Set(filtered.slice(page*10,page*10+10));
+   all.forEach(r=>r.classList.toggle('fleetOff',!visible.has(r)));
+   status.textContent=filtered.length+' résultat(s) · '+(page+1)+' / '+count;back.disabled=!page;more.disabled=page>=count-1;tools.hidden=!searchable&&count===1;
+  }
+  if(searchable)new MutationObserver(update).observe(tbody,{childList:true});update()
+ }
+ paginate($('vehiclesRows'),true);
+ const history=$('historyTables');
+ function pages(){history.querySelectorAll('.tablewrap>table>tbody').forEach(t=>{if(!t.dataset.paged){t.dataset.paged='1';paginate(t,false)}})}
+ new MutationObserver(pages).observe(history,{childList:true});pages();
 })();
 </script>
 </body></html>
